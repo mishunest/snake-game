@@ -1,0 +1,19 @@
+{
+  "name": "snake-game",
+  "version": "1.0.0",
+  "description": "A classic Snake Game built using HTML, CSS, and JavaScript. Control the snake, eat food, grow longer, and beat your high score! Features include smooth controls, increasing challenges, and persistent high-score saving using LocalStorage.",
+  "keywords": [
+    "game",
+    "canvas",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "license": "ISC",
+  "author": "Vishal",
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
